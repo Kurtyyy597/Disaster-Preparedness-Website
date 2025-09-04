@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 140px;
+    scroll-behavior: smooth;
+}
+
+h2, p {
+    padding-left: 30px;
+    padding-right: 30px;
+    justify-content: center;
+    color: rgb(195, 201, 205);
+}
+
+h2 {
+    size: 60px;
+}
+
+#navbar {
+    background-color: #333; /* Match with other navbar styles */
+    color: white;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+#navbar:hover {
+    background-color: #555;
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1550px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    flex: 1;
+}
+
+.logo img {
+    max-width: 100px;
+}
+
+#menu {
+    list-style: none;
+    display: flex;
+    flex: 2;
+    justify-content: right;
+}
+
+#menu li {
+    font-size: large;
+}
+
+#menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 38px 30px;
+    transition: background-color 0.3s;
+}
+
+#menu li a:hover {
+    background-color: #acaaaa;
+    border-radius: 5px;
+    color: black;
+}
+
+#menu li a.active {
+    background-color: #4383FF; /* Highlight active item */
+    color: white;
+    border-radius: 5px;
+}
+
+#menu li a.active:hover {
+    background-color: #3278FF; /* Change color on hover when active */
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px 20px 20px 70px;
+    display: flex;
+    align-items: center;
+}
+
+#title {
+    font-size: 80px;
+    color: rgb(28, 138, 175);
+    font-family: fantasy;
+    line-height: 1;
+    letter-spacing: 12px;
+    animation: slideIn 1s ease-out;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* The wrapper that holds the images */
+/* The wrapper that holds the images */
+/* The wrapper that holds the images */
+/* The wrapper that holds the images */
+/* The wrapper that holds the images */
+.wrapper {
+    display: flex;
+    animation: slide 12s infinite; /* Adjusted to 12s so each slide happens every 3 seconds */
+    width: 100%; /* Use 100% of the width */
+}
+
+/* Keyframes for sliding effect */
+@keyframes slide {
+    0% {
+        transform: translateX(0); /* Show first image */
+    }
+    25% {
+        transform: translateX(-100%); /* Slide to the second image */
+    }
+    50% {
+        transform: translateX(-200%); /* Slide to the third image */
+    }
+    75% {
+        transform: translateX(-300%); /* Slide to the fourth image */
+    }
+    100% {
+        transform: translateX(0); /* Loop back to the first image */
+    }
+}
+
+/* Image container */
+#image-container {
+    flex: 1;
+    text-align: center; /* Center the image */
+    width: 25%; /* Each image takes 25% of the total width */
+    padding: 10px; /* Add space around each image */
+}
+
+/* Adjusting the images */
+#image-container img {
+    width: 100%; /* Make each image take up 100% of its container's width */
+    height: auto; /* Maintain aspect ratio */
+    max-width: 300px; /* Set a max-width to prevent large images */
+    object-fit: cover; /* Ensure images fill the container without distortion */
+    border-radius: 8px; /* Optional: rounded corners */
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    .wrapper {
+        min-width: 30%;
+    }
+    #image-container {
+        min-width: 40%;
+        display: block;
+    }
+    h2, p {
+        width: 100%;
+        padding: 0px 10px 0px 30px;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

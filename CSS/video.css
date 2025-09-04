@@ -1,0 +1,29 @@
+.video-section {
+    margin: 20px 0;
+    text-align: center;
+    color: #fff; /* Make the text white for visibility */
+}
+
+.video-section h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #6216e4;
+}
+
+.video-container {
+    max-width: 100%; /* Make sure the video container takes full width */
+    height: auto; /* Keep the height proportional */
+    display: flex;
+    justify-content: center; /* Center the video horizontally */
+    align-items: center; /* Center the video vertically if needed */
+}
+
+.video-container iframe {
+    width: 100%; /* Make the iframe take 100% width of its container */
+    height: 70vh; /* Adjust the height to fit 70% of the viewport height, but feel free to adjust */
+    border: 2px solid #f5a623; /* Border around the video */
+    border-radius: 8px;
+    max-width: 960px; /* Limit the width to avoid video becoming too large */
+    margin: 0 auto; /* Center the video horizontally */
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratings - BARYO 659-A</title>
+    <link rel="stylesheet" href="/CSS/ratings.css">
+    <link rel="stylesheet" href="/CSS/disaster.css"> <!-- optional if navbar shared -->
+</head>
+<body class="ratings-page">
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-wrapper">
+            <div class="logo">
+                <img src="/images/659-A Logo.png" alt="Logo" width="100">
+            </div>
+            <ul id="menu">
+                <li><a href="Homepage.html">Home</a></li>
+                <li><a href="typhoon.html">Typhoon</a></li>
+                <li><a href="flood.html">Flood</a></li>
+                <li><a href="fire.html">Fire</a></li>
+                <li><a href="earthquake.html">Earthquake</a></li>
+                <li><a href="ratings.html" class="active">Ratings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Ratings Wrapper -->
+    <div class="ratings-wrapper">
+        <h3>Rate Your Experience</h3>
+
+        <!-- Star Rating -->
+        <div class="rating">
+            <i class="bx bx-star star" data-value="1"></i>
+            <i class="bx bx-star star" data-value="2"></i>
+            <i class="bx bx-star star" data-value="3"></i>
+            <i class="bx bx-star star" data-value="4"></i>
+            <i class="bx bx-star star" data-value="5"></i>
+            <input type="hidden" name="rating" value="0">
+        </div>
+
+        <!-- Form -->
+        <form id="ratingForm">
+            <div class="questions">
+                <p>What did you like about our services?</p>
+                <textarea name="feedback" placeholder="Write your feedback here..." rows="4"></textarea>
+            </div>
+
+            <div class="questions">
+                <p>Any suggestions or improvements?</p>
+                <textarea name="suggestions" placeholder="Your suggestions..." rows="4"></textarea>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit" class="btn submit">Submit</button>
+                <button type="button" class="btn cancel" onclick="window.location.reload()">Cancel</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/Js/ratings.js"></script>
+    <script src="/Js/website.js"></script>
+</body>
+</html>

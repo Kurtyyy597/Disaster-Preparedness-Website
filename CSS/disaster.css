@@ -1,0 +1,487 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 80px; 
+    overflow-x: hidden; 
+    font-family: 'Poppins', sans-serif; 
+    background-color: #f4f4f9; 
+    line-height: 1.7; 
+}
+
+
+#navbar {
+    background-color: #333; 
+    color: white;
+    padding: 15px 0; 
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); 
+    transition: background-color 0.3s ease; 
+}
+
+#navbar:hover {
+    background-color: #555; 
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1550px;
+    margin: 0 auto;
+    padding: 0 20px; 
+}
+
+.logo {
+    flex: 1;
+    transition: transform 0.3s ease; 
+}
+
+.logo img {
+    max-width: 120px;
+    transition: transform 0.3s ease; 
+}
+
+.logo:hover img {
+    transform: scale(1.1); 
+}
+
+#menu {
+    list-style: none;
+    display: flex;
+    flex: 2;
+    justify-content: flex-end;
+}
+
+#menu li {
+    font-size: 18px; 
+    position: relative; 
+    margin: 0 20px; 
+    text-transform: uppercase; 
+    font-weight: 600;
+}
+
+#menu li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 15px 25px;
+    display: block;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+
+#menu li a:hover {
+    background-color: #6161ff;
+    color: #fff;
+    transform: scale(1.1);
+    letter-spacing: 1px; 
+}
+
+
+#menu li a.active {
+    background-color: #6173ff;
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+header {
+    margin-top: 120px; 
+    margin-left: 50px;
+}
+
+
+main {
+    padding: 20px;
+    margin-top: 60px; 
+    overflow-y: auto; 
+    text-align: justify; 
+    color: #333; 
+}
+
+
+p, li, span, a {
+    font-size: 18px; 
+    color: #555555; 
+    line-height: 1.8; 
+    margin-bottom: 15px; 
+    transition: color 0.3s ease; 
+}
+
+
+p:hover, li:hover, span:hover {
+    color: #90ff61; 
+}
+
+/* Image Section */
+.image-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.image-slots {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.image-slots img {
+    width: 400px;
+    height: 250px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+/* Add hover effect on images */
+.image-slots img:hover {
+    transform: scale(1.05); /* Slightly enlarge images on hover */
+}
+
+/* Header and Section Titles */
+h1, h2, h3 {
+    color: #1edb6a; 
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif; 
+    margin-bottom: 20px; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    text-align: center;
+    
+}
+
+h1 {
+    font-size: 40px;
+    color: #0d46d6; 
+}
+
+h2 {
+    font-size: 32px;
+    color: #7813cf; 
+    
+}
+
+h3 {
+    font-size: 26px;
+    color: #878d7f; 
+}
+
+
+footer {
+    text-align: center;
+    align-items: center;
+    padding-top: 30px;
+    font-size: 16px;
+    background-color: #bcc7d2;
+    color: #ecf0f1; 
+}
+
+
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+form {
+    margin-top: 50px;
+    text-align: center; 
+}
+
+form button {
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+
+form button:hover {
+    background-color: #e85a4f;
+    transform: scale(1.05); 
+}
+
+
+.tion {
+    animation: none !important;
+}
+
+.animated-section {
+    animation: slideIn 1s ease-out;
+}
+
+body.typhoon-page .tion,
+body.typhoon-page .animated-section {
+    animation: none !important;
+    transition: none !important;
+}
+
+
+main p, 
+main li, 
+main span, 
+main a,
+.text-content p,
+.text-content li,
+.text-content span,
+.text-content a {
+    font-size: 18px;
+    color: #333;
+    background-color: #ffffff;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    line-height: 1.9;
+    transition: all 0.3s ease;
+}
+
+
+main p:hover, 
+main li:hover, 
+main span:hover,
+.text-content p:hover,
+.text-content li:hover,
+.text-content span:hover {
+    color: #ff6f61;
+    transform: translateY(-3px);
+}
+
+
+main h1, 
+main h2, 
+main h3,
+.text-content h1,
+.text-content h2,
+.text-content h3 {
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 25px;
+    
+    padding: 10px 20px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+main h1 { font-size: 42px; color: #2c3e50; }
+main h2 { font-size: 34px; color: #34495e; }
+main h3 { font-size: 28px; color: #7f8c8d; }
+
+.text-content h1 { font-size: 42px; color: #2c3e50; }
+.text-content h2 { font-size: 34px; color: #34495e; }
+.text-content h3 { font-size: 28px; color: #7f8c8d; }
+
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* General Styles for the Page */
+body {
+    background-color: rgba(0, 0, 0, 0.923);
+    font-family: 'Oswald', sans-serif;
+    color: #fff;
+}
+
+/* Section Styling for Colors */
+.do-section, .dont-section, .tips-section, .emergency-contacts-section, .video-section {
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.do-section {
+    background-color: #a8e6a3; /* Light Green */
+}
+
+.dont-section {
+    background-color: #f8a5a3; /* Light Red */
+}
+
+.tips-section {
+    background-color: #a2d9f7; /* Light Blue */
+}
+
+.emergency-contacts-section {
+    background-color: #f9e29f; /* Light Yellow */
+}
+
+.video-section {
+    background-color: #ffcc99; /* Light Orange */
+}
+
+/* Heading and List Style Adjustments */
+h2.tion, h3.tion {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+li a {
+    color: #333;
+    text-decoration: none;
+}
+
+li a:hover {
+    text-decoration: underline;
+}
+
+/* Specific Classes for Content */
+.ins {
+    color: #333;
+    font-weight: bold;
+}
+
+.truc {
+    color: #d9534f; /* Dark Red */
+}
+
+.EC {
+    color: #f39c12; /* Dark Yellow */
+}
+
+/* Flood Preparedness Plan Section */
+.preparedness-section {
+    background-color: #E0F7FA; /* Light cyan for flood preparedness */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.preparedness-section h2 {
+    color: #00796B; /* Darker teal */
+}
+
+.preparedness-section ul {
+    list-style: none;
+}
+
+.preparedness-section ul li {
+    font-size: 16px;
+    color: #004D40; /* Dark greenish blue */
+}
+
+/* Weather Alert System Section */
+.alert-system-section {
+    background-color: #FFEB3B; /* Bright yellow for weather alerts */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.alert-system-section h2 {
+    color: #F57F17; /* Dark amber */
+}
+
+.alert-system-section ul {
+    list-style: none;
+}
+
+.alert-system-section ul li {
+    font-size: 16px;
+    color: #F57F17; /* Amber */
+}
+
+.alert-system-section ul li a {
+    color: #FF6F00; /* Bright orange for links */
+    text-decoration: none;
+}
+
+.alert-system-section ul li a:hover {
+    color: #D32F2F; /* Red when hovered */
+}
+
+.equipment-section {
+    background-color: #E0F7FA; /* Light cyan for flood preparedness */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.equipment-section h2 {
+    color: #00796B; /* Darker teal */
+}
+
+.equipment-section ul {
+    list-style: none;
+}
+
+.equipment-section ul li {
+    font-size: 16px;
+    color: #004D40; /* Dark greenish blue */
+}
+
+/* Weather Alert System Section */
+.prevention-section {
+    background-color: #FFEB3B; /* Bright yellow for weather alerts */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.prevention-section h2 {
+    color: #F57F17; /* Dark amber */
+}
+
+.prevention-section ul {
+    list-style: none;
+}
+
+.prevention-section ul li {
+    font-size: 16px;
+    color: #F57F17; /* Amber */
+}
+
+.prevention-section ul li a {
+    color: #FF6F00; /* Bright orange for links */
+    text-decoration: none;
+}
+
+.preparedness-section ul li a:hover {
+    color: #D32F2F; /* Red when hovered */
+}
+
+
+
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    .do-section, .dont-section, .tips-section, .emergency-contacts-section, .video-section {
+        padding: 10px;
+    }
+}
+
